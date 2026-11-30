@@ -5,8 +5,8 @@ export const asset = (p) => `${import.meta.env.BASE_URL}${p}`
 
 export const CONFIG = {
   name: 'جني❤️',                          // اسم المرسل اللي بيظهر فوق
-  avatar: asset('photos/avatar.jpg'),     // صورته (لو مش موجودة بيظهر أول حرف)
-  music: asset('love.mp3'),
+avatar: asset('photos/avatar.jpg'),
+music: asset('voice2.mp3'),
 
   // شاشة القفل
   lock: { time: '12:00', date: 'October، 2025', text: '9+ new messages' },
